@@ -2,15 +2,15 @@
 
 
 Sections:
-- [Active Material](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#active-material)
-- [Apply Colorset](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#apply-colorset)
-- [Glossy Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#apply-glossy-shader)
-- [Eye Catchlight Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#apply-eye-catchlight-shader)
-- [MekTools Skin Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#apply-mektools-skin-shader)
-- [MekTools Eye Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#apply-mektools-eye-shader)
-- [Colorsetter Shaders](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#apply-colorsetter-shaders)
-- [Colorsetter Gear Texture Folder](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#colorsetter-gear-texture-folder)
-- [Background Color](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#background-color)
+- [Active Material](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#active-material)
+- [Apply Colorset](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-colorset)
+- [Glossy Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-glossy-shader)
+- [Eye Catchlight Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-eye-catchlight-shader)
+- [MekTools Skin Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-mektools-skin-shader)
+- [MekTools Eye Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-mektools-eye-shader)
+- [Colorsetter Shaders](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-colorsetter-shaders)
+- [Colorsetter Gear Texture Folder](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#colorsetter-gear-texture-folder)
+- [Background Color](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#background-color)
 
 
 ------
@@ -99,19 +99,19 @@ Automatically adds the Colorsetter Shaders to the currently selected mesh, and a
 
 Upon applying this shader, a BACKUP of the original material is stored (it is the ORIGINAL name of the material prefixed with 'backup_'. This addon also adds a 'colorsetter_' prefix to the material as name as well. Pressing the 'X' button deletes the 'colorsetter_' material and restores the original 'backup_' to the active material for this mesh.
 
-If [Apply .chara To Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#anamnesis-chara-file-apply-to-model) was used beforehand, it will automatically apply the .chara file's colors upon adding a Colorsetter Shader
+If [Apply .chara To Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#anamnesis-chara-file-apply-to-model) was used beforehand, it will automatically apply the .chara file's colors upon adding a Colorsetter Shader
 
 Sample Video:
 
 https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/20f4480a-9aec-425b-bb94-0122e42475e5
 
 Sections:
-- [Skin](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#skin)
-- [Eyes](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#eyes)
-- [Face](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#face)
-- [Face Accent](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#face-accent)
-- [Hair](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#hair)
-- [Hrothgar/Miqote Tail](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#hrothgar--miqote-tail)
+- [Skin](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#skin)
+- [Eyes](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#eyes)
+- [Face](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#face)
+- [Face Accent](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#face-accent)
+- [Hair](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#hair)
+- [Hrothgar/Miqote Tail](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#hrothgar--miqote-tail)
 
 ------
 
@@ -123,7 +123,7 @@ To be applied to any/all skin materials. You will know if this is the right mate
 
 The default skin textures are [included in this addon](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/ffxiv_mmd_tools_helper/assets/ffxiv_skin), and will be automatically applied to your FFXIV model. 
 
-The skin type is detected depending on your race, tribe and gender. These details are from the [Face mesh upon .fbx import and storing the details it in the armature's custom properties data](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#import-ffxiv-fbx-file). 
+The skin type is detected depending on your race, tribe and gender. These details are from the [Face mesh upon .fbx import and storing the details it in the armature's custom properties data](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#import-ffxiv-fbx-file). 
 
 **Properties:**
 - **Skin Color**
@@ -151,7 +151,7 @@ To be applied to the eyes material. You will know if this is the right material 
 
 The default iris textures are [included in this addon](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/ffxiv_mmd_tools_helper/assets/ffxiv_iris), and will be automatically applied to your FFXIV model. 
 
-The iris type is detected depending on your race and tribe. These details are from the [Face mesh upon .fbx import and storing the details it in the armature's custom properties data](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#import-ffxiv-fbx-file). 
+The iris type is detected depending on your race and tribe. These details are from the [Face mesh upon .fbx import and storing the details it in the armature's custom properties data](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#import-ffxiv-fbx-file). 
 
 **Properties:**
 - **Eye Color**
@@ -295,4 +295,3 @@ To see the actual error message, attempt to use the color setter plugin manually
 
 Adds a background color that can be seen in renders. This is perfect for green screening/keying, as it is a uniform color and there is no gradient or shadows,  and it does NOT bleed any light/color onto your scene. Pressing the 'X' button will remove the shaders.
 
-------
