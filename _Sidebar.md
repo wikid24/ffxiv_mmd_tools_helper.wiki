@@ -16,5 +16,5 @@ Manual:
 * [Miscellaneous Tools]()
 * [Export MMD Preparation]()
 * [Tex/DDS Converter]()
-* Retargeting Sidebar
+* [Retargeting Sidebar]()
 
