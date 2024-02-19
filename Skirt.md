@@ -1,14 +1,14 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/3d688d98-760b-4585-9c5c-3a64ea6bad4c)
 
 Sections:
-- [Generate a New Skirt Object](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#generate-a-new-skirt-object)
-- [Move Mesh To New Skirt Object](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#move-mesh-to-new-skirt-object)
-- [Weight Paint Transfer to Mesh](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#weight-paint-transfer-to-mesh)
-- [Delete FFXIV & Unused Skirt Vertex Groups](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#delete-ffxiv--unused-skirt-vertex-groups)
-- [Move Skirt Bones and Meshes to Armature](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#move-skirt-bones-and-meshes-to-armature)
-- [Generate Skirt Rigid Bodies](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#generate-skirt-rigid-bodies)
-- [Generate Skirt Joints](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#generate-skirt-joints)
-- [Vertex Group List](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#vertex-group-list)
+- [Generate a New Skirt Object](#generate-a-new-skirt-object)
+- [Move Mesh To New Skirt Object](#move-mesh-to-new-skirt-object)
+- [Weight Paint Transfer to Mesh](#weight-paint-transfer-to-mesh)
+- [Delete FFXIV & Unused Skirt Vertex Groups](#delete-ffxiv--unused-skirt-vertex-groups)
+- [Move Skirt Bones and Meshes to Armature](#move-skirt-bones-and-meshes-to-armature)
+- [Generate Skirt Rigid Bodies](#generate-skirt-rigid-bodies)
+- [Generate Skirt Joints](#generate-skirt-joints)
+- [Vertex Group List](#vertex-group-list)
 
 
 ------
