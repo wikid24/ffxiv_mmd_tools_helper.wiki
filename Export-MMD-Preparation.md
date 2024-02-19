@@ -1,5 +1,3 @@
-## Export MMD Preparation
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/33efbe03-5e89-4fc0-8a3b-0ef92b1e869d)
 
 Sections:
