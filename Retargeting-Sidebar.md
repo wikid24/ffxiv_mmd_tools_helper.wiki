@@ -7,9 +7,4 @@ Additional controls and tools for the [Animation Retargeting addon](https://gith
 
 Sections:
 - [Add Bone Mapping](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Add-Bone-Mapping)
-- [Rest Position Adjustments](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#rest-position-adjustments)
-
-------
-
-------
-
+- [Rest Position Adjustments](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rest-Position-Adjustments)
