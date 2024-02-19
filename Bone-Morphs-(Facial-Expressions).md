@@ -1,5 +1,3 @@
-## Bone Morphs (Facial Expressions)
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/168df871-2fa1-4e3f-9e5b-fdd808369f44)
 
 Bone Morphs defines how much each posebone should move in order to make a facial expression.
