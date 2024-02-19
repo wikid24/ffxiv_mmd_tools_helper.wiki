@@ -1,7 +1,9 @@
 * [Install Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Install-Guide)
 * [Quickstart Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide)
 * [FAQ](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ)
+
 * Manual
+
   * [FFXIV MMD Sidebar](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FFXIV-MMD-Sidebar)
     * [Import FFXIV Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model)
     * [Language and Translation](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Language-And-Translation)
@@ -15,7 +17,7 @@
     * [Miscellaneous Tools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools)
     * [Export MMD Preparation](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-MMD-Preparation)
     * [Tex/DDS Converter](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Tex-DDS-Converter)
-  * Retargeting Sidebar
-    * [Retargeting Sidebar](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Retargeting-Sidebar)
+
+  * [Retargeting Sidebar](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Retargeting-Sidebar)
     * [Add Bone Mapping](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Add-Bone-Mapping)
     * [Rest Position Adjustments](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rest-Position-Adjustments)
