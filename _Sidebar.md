@@ -4,7 +4,7 @@
   * Import .fbx and animate
   * Apply Colorsetter Shaders
   * Export .pmx files
-  * Batch Convert between .tex & .dds
+  * Batch convert between .tex & .dds
 * [FAQ](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ)
 
 * Manual
