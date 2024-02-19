@@ -1,5 +1,8 @@
 * [Install Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Install-Guide)
-* [Quickstart Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide)
+* [Quickstart Guides](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide)
+  * Export .fbx out of TexTools (Using Anamnesis)
+  * Import .fbx and Animate in Blender
+  * Export .pmx File
 * [FAQ](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ)
 
 * Manual
