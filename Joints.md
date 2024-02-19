@@ -1,10 +1,10 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/2be9f179-7797-4f8e-b235-f6a626a6bd21)
 
 Sections:
-- [Visibility Shortcuts](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#visibility-shortcuts-2)
-- [Joint Select Controls](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#joint-select-controls)
-- [Joint Transform Controls](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#joint-transform-controls)
-- [Joint Create](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#joint-create)
+- [Visibility Shortcuts](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Joints#visibility-shortcuts-2)
+- [Joint Select Controls](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Joints#joint-select-controls)
+- [Joint Transform Controls](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Joints#joint-transform-controls)
+- [Joint Create](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Joints#joint-create)
 
 ------
 
