@@ -1,7 +1,7 @@
 * [Install Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Install-Guide)
 
 * [Quickstart Guides](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide)
-  * [Export .fbx f/ TexTools (w/ Anamnesis)](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/ef673466-007f-473f-93c7-9320205ba3c9)
+  * [Export .fbx f/ TexTools (w/ Anamnesis)](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis)
   * [Import .fbx and animate](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character)
   * Apply Colorsetter Shaders
   * Export .pmx files
