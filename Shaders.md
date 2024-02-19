@@ -1,6 +1,3 @@
-
-## Shaders
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/3dbf771c-c03e-4186-a6bc-7ecd978779f0)
 
 
