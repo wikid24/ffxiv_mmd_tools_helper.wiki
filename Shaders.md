@@ -2,21 +2,21 @@
 
 
 Sections:
-- [Active Material](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#active-material)
-- [Add Glossy Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-glossy-shader)
-- [Add Eye Catchlight Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-eye-catchlight-shader)
+- [Active Material](#active-material)
+- [Add Glossy Shader](#apply-glossy-shader)
+- [Add Eye Catchlight Shader](#apply-eye-catchlight-shader)
 - Apply Mektools Shader
-    - [MekTools Skin Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-mektools-skin-shader)
-    - [MekTools Eye Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-mektools-eye-shader)
-- [Colorsetter Shaders](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-colorsetter-shaders)
-    - [Skin](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#skin)
-    - [Eyes](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#eyes)
-    - [Face](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#face)
-    - [Face Accent](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#face-accent)
-    - [Hair](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#hair)
-    - [Hrothgar / Miqote Tail](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#hrothgar--miqote-tail)
-- [Colorsetter Gear Texture Folder](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#colorsetter-gear-texture-folder)
-- [Background Color](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#background-color)
+    - [MekTools Skin Shader](#apply-mektools-skin-shader)
+    - [MekTools Eye Shader](#apply-mektools-eye-shader)
+- [Colorsetter Shaders](#apply-colorsetter-shaders)
+    - [Skin](#skin)
+    - [Eyes](#eyes)
+    - [Face](#face)
+    - [Face Accent](#face-accent)
+    - [Hair](#hair)
+    - [Hrothgar / Miqote Tail](#hrothgar--miqote-tail)
+- [Colorsetter Gear Texture Folder](#colorsetter-gear-texture-folder)
+- [Background Color](#background-color)
 
 
 ------
