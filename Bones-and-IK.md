@@ -1,10 +1,10 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/1fcd5396-ca1b-40bd-9056-7a144297acf3)
 
 Sections:
-- [Visibility Shortcuts](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#visibility-shortcuts)
-- [MMD Conversion Dropdown List](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#mmd-conversion-dropdown-list)
-- [Find & Replace](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#find--replace)
-- [Bone Groups](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#bone-groups)
+- [Visibility Shortcuts](#visibility-shortcuts)
+- [MMD Conversion Dropdown List](#mmd-conversion-dropdown-list)
+- [Find & Replace](#find--replace)
+- [Bone Groups](#bone-groups)
 
 ------
 
