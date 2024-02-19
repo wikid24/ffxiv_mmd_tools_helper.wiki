@@ -46,7 +46,7 @@ Leverages the [metadata bone group dictionary](https://github.com/wikid24/ffxiv_
 
 Leverages the [metadata bone group dictionary](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/ffxiv_mmd_tools_helper/data/bones_metadata_ffxiv_dictionary.csv) to sort the bone order in MMD Tools. 
 
-THIS IS VERY IMPORTANT FOR PMX EXPORT TO FOLLOW THESE STEPS IN ORDER (taken from the [FAQ guide for exporting to PMX Format](https://github.com/wikid24/ffxiv_mmd_tools_helper#q-i-want-to-export-my-model-to-pmx-format-how-do-i-do-that)):
+THIS IS VERY IMPORTANT FOR PMX EXPORT TO FOLLOW THESE STEPS IN ORDER (taken from the [FAQ guide for exporting to PMX Format](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-i-want-to-export-my-model-to-pmx-format-how-do-i-do-that)):
 
 2) On the MMD Tools Plugin -> **Bone Order** Panel -> Click on that weird square shape on the bottom
 3) Click on the arrow to expand the menu
