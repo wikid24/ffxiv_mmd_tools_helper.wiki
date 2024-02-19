@@ -1,10 +1,10 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/1fcd5396-ca1b-40bd-9056-7a144297acf3)
 
 Sections:
-- [Visibility Shortcuts](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#visibility-shortcuts)
-- [MMD Conversion Dropdown List](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#mmd-conversion-dropdown-list)
-- [Find & Replace](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#find--replace)
-- [Bone Groups](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#bone-groups)
+- [Visibility Shortcuts](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#visibility-shortcuts)
+- [MMD Conversion Dropdown List](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#mmd-conversion-dropdown-list)
+- [Find & Replace](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#find--replace)
+- [Bone Groups](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#bone-groups)
 
 ------
 
@@ -23,7 +23,7 @@ Shortcuts to the standard visibility options found on **Armature** -> **Viewport
     - Envelope
     - B-Bone
     - Wire
-- Hide/Show armature (shortcut to the **MMD Tools** hide/show armature button, only displayed if model has been [converted to MMD Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#initialize-mmd-struture) format):
+- Hide/Show armature (shortcut to the **MMD Tools** hide/show armature button, only displayed if model has been [converted to MMD Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#initialize-mmd-struture) format):
 
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/36507716-0f5b-4bad-b976-b4af4d34a73e)
 
@@ -34,7 +34,7 @@ Shortcuts to the standard visibility options found on **Armature** -> **Viewport
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/5262e25b-e78d-4b2d-be02-31f7f054699c)
 
 
-Various steps to add/remove certain bones to MMD Format. _NOTE: Bones must be renamed from ['FFXIV' to 'MMD English' format](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#mass-rename-bones) for most of these to work._
+Various steps to add/remove certain bones to MMD Format. _NOTE: Bones must be renamed from ['FFXIV' to 'MMD English' format](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#mass-rename-bones) for most of these to work._
 
 #### Run Steps 1 to 12
 
@@ -42,7 +42,7 @@ Shortcut to running steps 1 to 12 in order
 
 #### 1  -  Remove unused bones (no vertex groups)
 
-Shortcut to [flag 'unused' bones](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#flag-unused-bones-as-unused) and [delete 'unused' bones](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#delete-unused-bones). 
+Shortcut to [flag 'unused' bones](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#flag-unused-bones-as-unused) and [delete 'unused' bones](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#delete-unused-bones). 
 Removes any bones without any meshes attached. Useful since the standard FFXIV bone struture that is imported includes bones including ones with no meshes attached. Removing them makes the armature cleaner / easier to see in Blender
 
 #### 2  -  Correct MMD Root and Center bones
@@ -104,7 +104,7 @@ And also adds the _special_ MMD Control bones (used to move the meshes in certai
 
 #### 12 -  Auto-Fix MMD Japanese/English Bone Names
 
-Shortcut to the [button with the same name](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#auto-fix-mmd-japanese--english-bone-names) in 'Export MMD Preparation' panel
+Shortcut to the [button with the same name](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#auto-fix-mmd-japanese--english-bone-names) in 'Export MMD Preparation' panel
 
 #### 13 -  Add Hand/Arm IK
 
@@ -149,7 +149,7 @@ Leverages the bone structure for boobs found on Genshin Impact models and applie
 - new j_mune_l/r_bot
 - new j_mune_core (parent bone to the _top and _bot bones)
 
-When combined with [converting this to an MMD Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#initialize-mmd-struture) and applying [Rigid Bodies from FFXIV Template](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#from-ffxiv-template) + [Joints from FFXIV Template](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#joints), give the boobs a better looking bounce effect using MMD physics.
+When combined with [converting this to an MMD Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#initialize-mmd-struture) and applying [Rigid Bodies from FFXIV Template](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#from-ffxiv-template) + [Joints from FFXIV Template](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK#joints), give the boobs a better looking bounce effect using MMD physics.
 
 https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/f2aa4972-e705-4df5-858f-28f2be539918
 
