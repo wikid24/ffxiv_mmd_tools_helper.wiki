@@ -1,5 +1,5 @@
 * [Install Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Install-Guide)
-* [Quickstart Guide]
+* [Quickstart Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide)
 * [FAQ]
 
 
