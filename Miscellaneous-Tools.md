@@ -1,11 +1,11 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/2e9399b8-1897-47dd-af46-279fad7c04e6)
 
 Sections:
-- [Dropdown List](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#dropdown-list)
-- [Bust Slider](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#bust-slider)
-- [Rigify Meta-Rig](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#rigify-meta-rig)
-- [MekTools Rig](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#mektools-rig)
-- [Bone Compare](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#bone-compare)
+- [Dropdown List](#dropdown-list)
+- [Bust Slider](#bust-slider)
+- [Rigify Meta-Rig](#rigify-meta-rig)
+- [MekTools Rig](#mektools-rig)
+- [Bone Compare](#bone-compare)
 
 ------
 
