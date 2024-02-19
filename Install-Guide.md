@@ -1,4 +1,4 @@
-# In order to use this tool, you need:
+# Prerequisites:
    - [Blender](https://www.blender.org/) (2.80+) or higher installed. Only [Blender 3.6 LTS](https://www.blender.org/download/lts/) is _officially_ supported, **BLENDER 4.0 DOES NOT WORK YET**([issue](https://github.com/wikid24/ffxiv_mmd_tools_helper/issues/5)).
    - [MMD Tools addon](https://github.com/UuuNyaa/blender_mmd_tools) for Blender
    - A FFXIV Model exported into .FBX file format
