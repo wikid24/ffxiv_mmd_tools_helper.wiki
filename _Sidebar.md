@@ -2,7 +2,7 @@
 * [Quickstart Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide)
 * [FAQ](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ)
 * Manual
-  * FFXIV MMD Sidebar
+  * [FFXIV MMD Sidebar](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FFXIV-MMD-Sidebar)
     * [Import FFXIV Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model)
     * [Language and Translation](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Language-And-Translation)
     * [Bones and IK](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bones-and-IK)
