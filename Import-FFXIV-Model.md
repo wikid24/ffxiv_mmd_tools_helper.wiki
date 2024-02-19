@@ -56,7 +56,7 @@
  
 ### Load Sample
  
- - Import an example .fbx model that is included with the plugin, and applies the same transformations that [**Import FFXIV .fbx File**](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#import-ffxiv-fbx-file) does:
+ - Import an example .fbx model that is included with the plugin, and applies the same transformations that [**Import FFXIV .fbx File**](#import-ffxiv-fbx-file) does:
     - AuRa Female
     - Elezen Female
     - Hrothgar Male
@@ -130,14 +130,14 @@ https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/ef673466-007f-
     
 ### Anamnesis .chara File Apply To Model:
 
-In addition to what [.chara File Read](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#anamnesis-chara-file-read) does, also:
+In addition to what [.chara File Read](#anamnesis-chara-file-read) does, also:
  
 1) Applies the Facial Deformation Shape Keys (shp_brw_a, etc) to the _all_ the meshes attached to the selected armature with a matching shape key name by setting the values to 1.0. Values are mapped in the [Chara File Dictionary](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/ffxiv_mmd_tools_helper/data/chara_file_dictionary.csv)
 
    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/7c260f02-acba-4571-ba7b-f2e5cd4c7000)
 
  
-2) Adds the FFXIV Race's MMD [Facial Expression Bone Morphs ](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#bone-morphs-facial-expressions) (eye blink, smile, etc.) to the model (only works if the model has been converted to MMD Format). 
+2) Adds the FFXIV Race's MMD [Facial Expression Bone Morphs ](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Bone-Morphs-(Facial-Expressions)) (eye blink, smile, etc.) to the model (only works if the model has been converted to MMD Format). 
 
    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/7146a3b1-a699-40c1-a9f3-d96dd49b806b)
 
