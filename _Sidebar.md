@@ -4,17 +4,19 @@
 
 
 Manual:
-* [Import FFXIV Model]()
-* [Language and Translation]()
-* [Bones and IK]()
-* [Rigid Bodies]()
-* [Joints]()
-* [Bone Morphs (Facial Expressions)]()
-* [Skirt]()
-* [Shaders]()
-* [Decals & Face Paint]()
-* [Miscellaneous Tools]()
-* [Export MMD Preparation]()
-* [Tex/DDS Converter]()
-* [Retargeting Sidebar]()
+* FFXIV MMD Sidebar
+  * [Import FFXIV Model]()
+  * [Language and Translation]()
+  * [Bones and IK]()
+  * [Rigid Bodies]()
+  * [Joints]()
+  * [Bone Morphs (Facial Expressions)]()
+  * [Skirt]()
+  * [Shaders]()
+  * [Decals & Face Paint]()
+  * [Miscellaneous Tools]()
+  * [Export MMD Preparation]()
+  * [Tex/DDS Converter]()
+* Retargeting Sidebar
+  * [Retargeting Sidebar]()
 
