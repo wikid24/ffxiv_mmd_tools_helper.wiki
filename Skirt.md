@@ -1,7 +1,3 @@
-
-
-## Skirt
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/3d688d98-760b-4585-9c5c-3a64ea6bad4c)
 
 Sections:
