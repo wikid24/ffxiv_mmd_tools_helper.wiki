@@ -1,6 +1,3 @@
-
-## Miscellaneous Tools
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/2e9399b8-1897-47dd-af46-279fad7c04e6)
 
 Sections:
