@@ -1,8 +1,4 @@
---------------
-
-# How to rig a character and get it dancing less than 60 seconds (my new workflow):
-
-## Part 1: Rigging your FFXIV Character using this plugin
+# Part 1: Rigging your FFXIV Character using this plugin
 
 On the **FFXIV MMD** tab
 1) On the **Import an FFXIV Model** panel, click on  **Import your model FBX File**
@@ -29,7 +25,7 @@ I may suggest saving your Blender file at this point so you can easily switch be
 
 --------------
 
-## Part 2: Animating your FFXIV Character using MMD Tools
+# Part 2: Animating your FFXIV Character using MMD Tools
 
 **Note: Step 9 skipped because the images are out of date**
  
