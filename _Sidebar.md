@@ -4,7 +4,7 @@
   * [Export .fbx f/ TexTools (w/ Anamnesis)](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis)
   * [Import .fbx and animate](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character)
   * [Apply Colorsetter Shaders](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Apply-Colorsetter-Shaders)
-  * Export .pmx files
+  * [Export .pmx files](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.pmx-files)
   * Batch convert between .tex & .dds
 
 * [FAQ](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ)
