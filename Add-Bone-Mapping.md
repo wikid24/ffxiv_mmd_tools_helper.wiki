@@ -1,13 +1,10 @@
-
-## Add Bone Mapping
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/89cee7ed-3153-4a40-b537-b1f6c9b27391)
 
 Displayed when entering 'Bone Mapping Mode' in the animation retargeting addon.
 
 Sections:
-- [Mapping Controls](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#mapping-controls)
-- [Add Mapping by Bone Type](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#add-mapping-by-bone-type)
+- [Mapping Controls](#mapping-controls)
+- [Add Mapping by Bone Type](#add-mapping-by-bone-type)
 
 ------
 
