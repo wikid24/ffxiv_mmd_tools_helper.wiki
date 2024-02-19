@@ -1,12 +1,12 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/33efbe03-5e89-4fc0-8a3b-0ef92b1e869d)
 
 Sections:
-- [Auto-Fix MMD Japanese / English Bone Names](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-MMD-Preparation#auto-fix-mmd-japanese--english-bone-names)
-- [Add Display Panels](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-MMD-Preparation#add-display-panels)
-- [Sort Bone Order / Deform Tiers](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-MMD-Preparation#sort-bone-order--deform-tiers)
-- [Lock Position & Rotation](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-MMD-Preparation#lock-position--rotation)
-- [Set Fixed Axis / Local Axis](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-MMD-Preparation#set-fixed-axis--local-axis)
-- [Hide Special & Physics Bones](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-MMD-Preparation#hide-special--physics-bones)
+- [Auto-Fix MMD Japanese / English Bone Names](#auto-fix-mmd-japanese--english-bone-names)
+- [Add Display Panels](#add-display-panels)
+- [Sort Bone Order / Deform Tiers](#sort-bone-order--deform-tiers)
+- [Lock Position & Rotation](#lock-position--rotation)
+- [Set Fixed Axis / Local Axis](#set-fixed-axis--local-axis)
+- [Hide Special & Physics Bones](#hide-special--physics-bones)
 
 ------
 
