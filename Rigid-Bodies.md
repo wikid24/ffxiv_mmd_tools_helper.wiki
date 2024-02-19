@@ -1,5 +1,3 @@
-## Rigid Bodies
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/c739e6f2-d242-4135-ae82-e810b802a4fc)
 
 Sections:
