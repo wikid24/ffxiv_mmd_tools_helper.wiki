@@ -1,13 +1,6 @@
-![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/79655313-f5e6-4415-97b8-de19a6b7650d)
-
-Sections:
-- [Import FFXIV .fbx File](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#import-ffxiv-fbx-file)
-- [Load Sample](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#load-sample)
-- [Initialize MMD Struture](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#initialize-mmd-struture)
-- [TexTools 'Saved' Folder](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#textools-saved-folder)
-- [Anamnesis .chara File Read](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#anamnesis-chara-file-read)
-- [Anamnesis .chara File Apply To Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#anamnesis-chara-file-apply-to-model)
-- [Color Swatches](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#color-swatches)
+| Image | Sections |
+|---|---|
+| ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/79655313-f5e6-4415-97b8-de19a6b7650d) | - [Import FFXIV .fbx File](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model#import-ffxiv-fbx-file)<br>- [Load Sample](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model#load-sample)<br>- [Initialize MMD Struture](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model#initialize-mmd-struture)<br>- [TexTools 'Saved' Folder](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model#textools-saved-folder)<br>- [Anamnesis .chara File Read](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model#anamnesis-chara-file-read)<br>- [Anamnesis .chara File Apply To Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model#anamnesis-chara-file-apply-to-model)<br>- [Color Swatches](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model#color-swatches) |
 
 -----
 
