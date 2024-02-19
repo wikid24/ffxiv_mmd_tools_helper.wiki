@@ -2,11 +2,11 @@
 
 A: Everything that is needed to export to PMX format is included in this plugin. 
 
-Immediately after step 4 on the [conversion guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide), run this command:
+Immediately after step 4 on the [conversion guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character), run this command:
 
 ![image](https://user-images.githubusercontent.com/19479648/225155767-6f97c683-edb0-44e3-b17a-9cb35eba3293.png)
 
-Next, after step 9 in the [conversion guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide), follow these steps:
+Next, after step 9 in the [conversion guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character), follow these steps:
 
 1) On the **Export MMD Preparation** Panel -> Click on **Add Display Panels** 
 
