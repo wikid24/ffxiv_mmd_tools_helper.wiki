@@ -14,6 +14,12 @@
 | * [Miscellaneous Tools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools) | ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/2e9399b8-1897-47dd-af46-279fad7c04e6) |
 | * [Export MMD Preparation](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-MMD-Preparation) | ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/33efbe03-5e89-4fc0-8a3b-0ef92b1e869d) |
 | * [Tex/DDS Converter](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Tex-DDS-Converter) | ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/d700cfc6-6f04-4c96-91e2-4a6db5ef498a) |
+
+
+# Retargeting Sidebar
+
+| | |
+|---|---|
 | * [Retargeting Sidebar](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Retargeting-Sidebar) | ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/5ac212ed-45ce-4413-b5f4-e81c81445ec1) |
 | * [Add Bone Mapping](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Add-Bone-Mapping) | ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/89cee7ed-3153-4a40-b537-b1f6c9b27391) |
 | * [Rest Position Adjustments](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rest-Position-Adjustments) | ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/b302bfea-a0f3-4062-a593-a899ed1a7060) |
