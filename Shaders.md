@@ -3,11 +3,11 @@
 
 Sections:
 - [Active Material](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#active-material)
-- [Apply Colorset](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-colorset)
-- [Glossy Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-glossy-shader)
-- [Eye Catchlight Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-eye-catchlight-shader)
+- [Add Glossy Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-glossy-shader)
+- [Add Eye Catchlight Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-eye-catchlight-shader)
 - [MekTools Skin Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-mektools-skin-shader)
 - [MekTools Eye Shader](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-mektools-eye-shader)
+- [Apply Colorset](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-colorset)
 - [Colorsetter Shaders](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#apply-colorsetter-shaders)
 - [Colorsetter Gear Texture Folder](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#colorsetter-gear-texture-folder)
 - [Background Color](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#background-color)
