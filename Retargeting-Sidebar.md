@@ -6,7 +6,7 @@
 Additional controls and tools for the [Animation Retargeting addon](https://github.com/Mwni/blender-animation-retargeting). **2.1.0 or later must be installed to see these controls**
 
 Sections:
-- [Add Bone Mapping](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#add-bone-mapping)
+- [Add Bone Mapping](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Add-Bone-Mapping)
 - [Rest Position Adjustments](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#rest-position-adjustments)
 
 ------
