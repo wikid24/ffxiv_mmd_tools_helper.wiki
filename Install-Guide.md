@@ -8,7 +8,7 @@
 
 # How to Install
 
- - Before you install, make sure you have all the [prerequisites installed first](https://github.com/wikid24/ffxiv_mmd_tools_helper#in-order-to-use-this-tool-you-need)
+ - Before you install, make sure you have all the [prerequisites installed first](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Install-Guide#prerequisites)
  - Download the [latest release package](https://github.com/wikid24/ffxiv_mmd_tools_helper/releases).zip
  - Go to Edit -> Preferences -> Add-ons -> Install and select the zip file you downloaded
 
