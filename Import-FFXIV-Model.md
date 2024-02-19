@@ -28,11 +28,11 @@
 
 - Adds custom object/data properties:
     - Armature **object**:
-        - ModelRaceType (used by various functions in this addon for automating settings such as [Auto-Applying the MekTools Rig](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#mektools-rig))
+        - ModelRaceType (used by various functions in this addon for automating settings such as [Auto-Applying the MekTools Rig](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#mektools-rig))
         - original_root_name (MMD Tools moves the armature to a new object called 'New MMD Model' upon converting it, so it's useful to know the original name sometimes)
         - ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/4575816f-ea8f-475d-a018-7e3ab83ccd75)
 
-    - Edit bone **data**: <-- This is captured to that if you change an edit bone's position you can [reset the edit bone](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#reset-selected-edit-bone-postions) at any time
+    - Edit bone **data**: <-- This is captured to that if you change an edit bone's position you can [reset the edit bone](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#reset-selected-edit-bone-postions) at any time
         - the head bone _local_ position 
         - the tail bone _local_ position
         - the matrix _local_ position        
