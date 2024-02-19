@@ -1,7 +1,7 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/c739e6f2-d242-4135-ae82-e810b802a4fc)
 
 Sections:
-- [Visibility Shortcuts](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rigid-Bodies#visibility-shortcuts-1)
+- [Visibility Shortcuts](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rigid-Bodies#visibility-shortcuts)
 - [Active Rigid Body / Bone](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rigid-Bodies#active-rigid-body--bone)
 - [Rigid Body Search](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rigid-Bodies#rigid-body-search)
 - [Bone Chain Select](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rigid-Bodies#bone-chain-select)
