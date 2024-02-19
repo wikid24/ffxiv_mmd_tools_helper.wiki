@@ -9,7 +9,7 @@
 
 * [FAQ](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ)
 
-* Manual
+* [Manual](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Manual)
 
   * [FFXIV MMD Sidebar](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FFXIV-MMD-Sidebar)
     * [Import FFXIV Model](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model)
