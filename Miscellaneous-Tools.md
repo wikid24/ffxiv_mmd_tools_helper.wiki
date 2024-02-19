@@ -39,7 +39,7 @@ Used for making sure MMD Tools doesn't crash or act weird when physics is turned
 
 #### Reset Selected Edit Bone Postions
 
-Resets the bone's position to the _original_ edit bone position that was captured upon [.fbx Import](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#import-ffxiv-fbx-file) in the _local_ space
+Resets the bone's position to the _original_ edit bone position that was captured upon [.fbx Import](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-FFXIV-Model#import-ffxiv-fbx-file) in the _local_ space
 
 ------
 
