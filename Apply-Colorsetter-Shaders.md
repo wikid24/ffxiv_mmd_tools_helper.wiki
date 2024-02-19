@@ -3,7 +3,7 @@ https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/0159a68a-b682-
 
 # Prerequisites
 In addition to having this plugin (FFXIV MMD Tools Helper) installed and running in Blender:
-- [Colorsetter Addon](https://github.com/imchillin/Anamnesis) must be installed and running
+- [Colorsetter Addon](https://drive.google.com/drive/folders/10ashyJJ4HhJqFxDVnGU6s9lyJ0aFHRwa) must be installed and running
 - FFXIV must be installed and running
 
 # Steps
