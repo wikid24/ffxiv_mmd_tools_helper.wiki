@@ -1,11 +1,11 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/2e9399b8-1897-47dd-af46-279fad7c04e6)
 
 Sections:
-- [Dropdown List](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#dropdown-list)
-- [Bust Slider](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#bust-slider)
-- [Rigify Meta-Rig](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#rigify-meta-rig)
-- [MekTools Rig](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#mektools-rig)
-- [Bone Compare](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#bone-compare)
+- [Dropdown List](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#dropdown-list)
+- [Bust Slider](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#bust-slider)
+- [Rigify Meta-Rig](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#rigify-meta-rig)
+- [MekTools Rig](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#mektools-rig)
+- [Bone Compare](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#bone-compare)
 
 ------
 
@@ -39,7 +39,7 @@ Used for making sure MMD Tools doesn't crash or act weird when physics is turned
 
 #### Reset Selected Edit Bone Postions
 
-Resets the bone's position to the _original_ edit bone position that was captured upon [.fbx Import](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#import-ffxiv-fbx-file) in the _local_ space
+Resets the bone's position to the _original_ edit bone position that was captured upon [.fbx Import](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Miscellaneous-Tools#import-ffxiv-fbx-file) in the _local_ space
 
 ------
 
