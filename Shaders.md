@@ -14,7 +14,7 @@ Sections:
     - [Face](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#face)
     - [Face Accent](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#face-accent)
     - [Hair](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#hair)
-    - [Hrothgar / Miqote Tail](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#hrothgar-miqote-tail)
+    - [Hrothgar / Miqote Tail](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#hrothgar--miqote-tail)
 - [Colorsetter Gear Texture Folder](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#colorsetter-gear-texture-folder)
 - [Background Color](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Shaders#background-color)
 
