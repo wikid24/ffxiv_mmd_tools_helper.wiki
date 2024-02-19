@@ -1,7 +1,7 @@
 * [Install Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Install-Guide)
 * [Quickstart Guides](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Quickstart-Guide)
-  * Export .fbx out of TexTools (Using Anamnesis)
-  * Import .fbx and animate in Blender
+  * Export .fbx f/ TexTools (w/ Anamnesis)
+  * Import .fbx and animate
   * Apply Colorsetter Shaders
   * Export .pmx files
   * Batch Convert between .tex & .dds
