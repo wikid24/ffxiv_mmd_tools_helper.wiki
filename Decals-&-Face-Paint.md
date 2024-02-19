@@ -1,5 +1,3 @@
-## Decals / Face Paint
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/a4191cb1-a5b3-492d-93b2-4d45017b6558)
 
 
