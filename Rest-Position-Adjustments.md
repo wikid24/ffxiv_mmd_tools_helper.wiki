@@ -1,5 +1,3 @@
-## Rest Position Adjustments
-
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/b302bfea-a0f3-4062-a593-a899ed1a7060)
 
 Sections:
