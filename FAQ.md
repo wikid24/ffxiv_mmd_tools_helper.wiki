@@ -2,27 +2,27 @@
 # Frequently Asked Questions:
 
 - Animation:
-    - [When I play an animation, the arms don't line up __exactly__ to the animation or clip/collide into the head/body/other hand at certain parts. How do I fix this?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-when-i-play-an-animation-the-arms-dont-line-up-exactly-to-the-animation-or-clipcollide-into-the-headbodyother-hand-at-certain-parts-how-do-i-fix-this)
-    - [Why are the leg meshes not following the leg bones? What kind of witchcraft is this??](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-why-are-the-leg-meshes-not-following-the-leg-bones-what-kind-of-witchcraft-is-this)
+    - [When I play an animation, the arms don't line up __exactly__ to the animation or clip/collide into the head/body/other hand at certain parts. How do I fix this?](#q-when-i-play-an-animation-the-arms-dont-line-up-exactly-to-the-animation-or-clipcollide-into-the-headbodyother-hand-at-certain-parts-how-do-i-fix-this)
+    - [Why are the leg meshes not following the leg bones? What kind of witchcraft is this??](#q-why-are-the-leg-meshes-not-following-the-leg-bones-what-kind-of-witchcraft-is-this)
 
 - Physics:
-    - [How do I get better physics working on the skirt? The default one sucks.](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-how-do-i-get-better-physics-working-on-the-skirt-the-default-one-sucks)
-    - [My character's skirt isn't complete all around, there are cuts in-between. How do I fix?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-my-characters-skirt-isnt-complete-all-around-there-are-cuts-in-between-how-do-i-fix)
-    - [I am using the new skirt method but I still get clipping on the legs with the skirt. What gives?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-i-am-using-the-new-skirt-method-but-i-still-get-clipping-on-the-legs-with-the-skirt-what-gives)
-    - [Physics is turned on -- Why is my character's skirt/tail going through the floor?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-physics-is-turned-on----why-is-my-characters-skirttail-going-through-the-floor)
-    - [There are other parts of my model that I want to apply physics to. How do I do it?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-there-are-other-parts-of-my-model-that-i-want-to-apply-physics-to-how-do-i-do-it)
-    - [When I start an animation, the model quickly transports to a location and messes up all the physics causing my character's boobs/skirt/hair/tail to warp in weird ways! How to fix?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-when-i-start-an-animation-the-model-quickly-transports-to-a-location-and-messes-up-all-the-physics-causing-my-characters-boobsskirthairtail-to-warp-in-weird-ways-how-to-fix)
-    - [The Rigid Body Collision Group Masks are not working! What am I doing wrong?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-the-rigid-body-collision-group-masks-are-not-working-what-am-i-doing-wrong)
+    - [How do I get better physics working on the skirt? The default one sucks.](#q-how-do-i-get-better-physics-working-on-the-skirt-the-default-one-sucks)
+    - [My character's skirt isn't complete all around, there are cuts in-between. How do I fix?](#q-my-characters-skirt-isnt-complete-all-around-there-are-cuts-in-between-how-do-i-fix)
+    - [I am using the new skirt method but I still get clipping on the legs with the skirt. What gives?](#q-i-am-using-the-new-skirt-method-but-i-still-get-clipping-on-the-legs-with-the-skirt-what-gives)
+    - [Physics is turned on -- Why is my character's skirt/tail going through the floor?](#q-physics-is-turned-on----why-is-my-characters-skirttail-going-through-the-floor)
+    - [There are other parts of my model that I want to apply physics to. How do I do it?](#q-there-are-other-parts-of-my-model-that-i-want-to-apply-physics-to-how-do-i-do-it)
+    - [When I start an animation, the model quickly transports to a location and messes up all the physics causing my character's boobs/skirt/hair/tail to warp in weird ways! How to fix?](#q-when-i-start-an-animation-the-model-quickly-transports-to-a-location-and-messes-up-all-the-physics-causing-my-characters-boobsskirthairtail-to-warp-in-weird-ways-how-to-fix)
+    - [The Rigid Body Collision Group Masks are not working! What am I doing wrong?](#q-the-rigid-body-collision-group-masks-are-not-working-what-am-i-doing-wrong)
 
 - Other/Miscellaneous:
 
-    - [Can I get rid all these extra bones (other viera ear bones,miquote ears on a non-miqote character, equipment attachment points that are not used, etc.) that my character does not use?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-can-i-get-rid-all-these-extra-bones-other-viera-ear-bonesmiquote-ears-on-a-non-miqote-character-equipment-attachment-points-that-are-not-used-etc-that-my-character-does-not-use)
-    - [Why are the textures all weird and black? They don't look like this in game.](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-why-are-the-textures-all-weird-and-black-they-dont-look-like-this-in-game)
-    - [I want to export my model to PMX Format. How do I do that?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-i-want-to-export-my-model-to-pmx-format-how-do-i-do-that)
-    - [My FFXIV chracter's clothing is overlapping! It doesn't look like that in game.](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-my-ffxiv-chracters-clothing-is-overlapping-it-doesnt-look-like-that-in-game)
-    - [I want to add new facial expressions or change the existing facial expressions. How?](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-i-want-to-add-new-facial-expressions-or-change-the-existing-facial-expressions-how)
-    - [Why does my character's hair have bald patches? HALP!](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-why-does-my-characters-hair-have-bald-patches-halp)
-    - [I want to do something rather complex in Blender, but I don't know how!](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/FAQ#q-i-want-to-automate-doing-something-complex-in-blender-but-i-dont-know-how)
+    - [Can I get rid all these extra bones (other viera ear bones,miquote ears on a non-miqote character, equipment attachment points that are not used, etc.) that my character does not use?](#q-can-i-get-rid-all-these-extra-bones-other-viera-ear-bonesmiquote-ears-on-a-non-miqote-character-equipment-attachment-points-that-are-not-used-etc-that-my-character-does-not-use)
+    - [Why are the textures all weird and black? They don't look like this in game.](#q-why-are-the-textures-all-weird-and-black-they-dont-look-like-this-in-game)
+    - [I want to export my model to PMX Format. How do I do that?](#q-i-want-to-export-my-model-to-pmx-format-how-do-i-do-that)
+    - [My FFXIV chracter's clothing is overlapping! It doesn't look like that in game.](#q-my-ffxiv-chracters-clothing-is-overlapping-it-doesnt-look-like-that-in-game)
+    - [I want to add new facial expressions or change the existing facial expressions. How?](#q-i-want-to-add-new-facial-expressions-or-change-the-existing-facial-expressions-how)
+    - [Why does my character's hair have bald patches? HALP!](#q-why-does-my-characters-hair-have-bald-patches-halp)
+    - [I want to do something rather complex in Blender, but I don't know how!](#q-i-want-to-automate-doing-something-complex-in-blender-but-i-dont-know-how)
 
 
 --------------
