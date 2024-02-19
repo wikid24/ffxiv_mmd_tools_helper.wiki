@@ -18,4 +18,4 @@
   * Retargeting Sidebar
     * [Retargeting Sidebar](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Retargeting-Sidebar)
     * [Add Bone Mapping](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Add-Bone-Mapping)
-    * [Rest Position Adjustments](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Retargeting-Sidebar)
+    * [Rest Position Adjustments](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Rest-Position-Adjustments)
