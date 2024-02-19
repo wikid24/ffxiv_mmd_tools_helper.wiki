@@ -1,14 +1,14 @@
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/3d688d98-760b-4585-9c5c-3a64ea6bad4c)
 
 Sections:
-- [Generate a New Skirt Object](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#generate-a-new-skirt-object)
-- [Move Mesh To New Skirt Object](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#move-mesh-to-new-skirt-object)
-- [Weight Paint Transfer to Mesh](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#weight-paint-transfer-to-mesh)
-- [Delete FFXIV & Unused Skirt Vertex Groups](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#delete-ffxiv--unused-skirt-vertex-groups)
-- [Move Skirt Bones and Meshes to Armature](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#move-skirt-bones-and-meshes-to-armature)
-- [Generate Skirt Rigid Bodies](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#generate-skirt-rigid-bodies)
-- [Generate Skirt Joints](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#generate-skirt-joints)
-- [Vertex Group List](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#vertex-group-list)
+- [Generate a New Skirt Object](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#generate-a-new-skirt-object)
+- [Move Mesh To New Skirt Object](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#move-mesh-to-new-skirt-object)
+- [Weight Paint Transfer to Mesh](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#weight-paint-transfer-to-mesh)
+- [Delete FFXIV & Unused Skirt Vertex Groups](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#delete-ffxiv--unused-skirt-vertex-groups)
+- [Move Skirt Bones and Meshes to Armature](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#move-skirt-bones-and-meshes-to-armature)
+- [Generate Skirt Rigid Bodies](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#generate-skirt-rigid-bodies)
+- [Generate Skirt Joints](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#generate-skirt-joints)
+- [Vertex Group List](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#vertex-group-list)
 
 
 ------
@@ -57,7 +57,7 @@ You can see if weight paint transferred properly by scrolling through the vertex
 
 https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/a529aa5c-cc10-4b92-8b11-e1859cd59388
 
-Note: After running this, you may want to test if the weight paint was transferred properly by going into 'Pose' mode and applying some simple rotation & location bone testing. If there are any issues with weight paint transfer, you can always start over from '[Generate a New Skirt Object](https://github.com/wikid24/ffxiv_mmd_tools_helper/tree/master/documentation#generate-a-new-skirt-object)' 
+Note: After running this, you may want to test if the weight paint was transferred properly by going into 'Pose' mode and applying some simple rotation & location bone testing. If there are any issues with weight paint transfer, you can always start over from '[Generate a New Skirt Object](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Skirt#generate-a-new-skirt-object)' 
 
 ------
 
@@ -99,5 +99,3 @@ https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/a64e1020-649c-
 ### Vertex Group List
 
 Lists all the vertex groups for the currently selected mesh. Useful when trying to see if weight painting was applied correctly while in weight painting mode.
-
-
