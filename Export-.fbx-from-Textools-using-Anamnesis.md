@@ -26,7 +26,7 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 5. If your character is Au Ra or Hyur Highlander, set the tribe for your Skin Race, otherwise leave it on Hyur Midlander. Also set the Default Race.
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/3076c8cb-2be5-4263-b811-f2f454d306a3)
 
-6. Now it's time to build your model in TexTools. Copy/Paste the model name from Blender System Console to the TexTools seach textbox and choose 'By Set'. A list of models matching that text you just pasted in will show up. 
+6. Now it's time to build your model in TexTools. Copy/Paste the model name from Blender System Console to the TexTools seach textbox and choose 'By Set'. A list of models matching that text you just pasted in will show up. Pick 'Add to FMV' to add this body part/equipment/accessory to the FMV window.
 
     For face/hair/tail there should only be one option selected:
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/8451d35c-2af3-48f8-bd2c-af1847c51712)
