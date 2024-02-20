@@ -5,6 +5,7 @@ https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/28c6c157-e985-
 # Prerequisites
 In addition to having this plugin (FFXIV MMD Tools Helper) installed and running in Blender, you need:
 - an .fbx file exported from TexTools ([Guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis)) - There are [other ways](https://www.youtube.com/watch?v=JbkNt51PRyM) to do it but, the guide is by far the fastest and easiest imho.
+- a .vmd (MMD animation) file to animate it in Part 2 of this guide
 
 # Part 1: Rigging your FFXIV Character using this plugin
 
