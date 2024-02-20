@@ -29,7 +29,9 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 
 7. When you're sure that you've gotten everything for your character added to the FMV window, select 'Export'. Name the model whatever you want and press save. You're all done!
 
-    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/2a512d97-fc3b-4ba3-bf60-b0d0e6f10652)
+    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/6f7dad0f-099d-4206-98ff-9f8d9e1678bd)
+
+    By default, .fbx file will be saved in your stored in your C:\Users\*username*\Documents\TexTools\Saved\FullModel\*whatever_you_called_it*' folder
 
 
     After you're finished with this, you can import your .fbx file into Blender using the steps in the [next guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character).
