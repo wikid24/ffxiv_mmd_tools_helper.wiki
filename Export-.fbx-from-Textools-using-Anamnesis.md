@@ -9,7 +9,7 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 
 
 # Steps
-1. In Anamnesis, export a .chara file (usually stored in your `C:\Users\*username*\Documents\Anamnesis\Characters` folder)
+1. In Anamnesis, export a .chara file by going to 'Export' -> 'Save with Metadata' (usually stored in your `C:\Users\*username*\Documents\Anamnesis\Characters` folder)
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/37b5e074-0ff0-40c8-830b-32c008cc51ad)
 
 2. In Blender using FFXIV MMD Helper addon, press the 'Read .chara file' button and open the .chara file you just created
