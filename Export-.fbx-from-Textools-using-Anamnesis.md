@@ -34,7 +34,7 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
     For equipment and accessories, it's almost the same as above but there is more steps involved as you need to pick the model that is designed for your character's **race/gender**:
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/4eff0c9d-17d6-4911-a4a4-e5745319f562)
 
-    If your character's race/gender is not directly selectable, choose one that applies to your model as well as the **closest associated race/gender** (for example on most torsos, the female human torso is the same as the female miqote/au-ra torso) and select 'Add to FMV'. Repeat this as many times as necessary until you have a FULL character model (hair/head/torso/legs/arms/tail/etc...). 
+    If your character's race/gender is not directly selectable, choose one that is the **closest associated race/gender** (for example on most torsos, the female human torso is the same as the female miqote/au-ra torso since they all use the same model) and select 'Add to FMV'. Repeat this as many times as necessary until you have a FULL character model (hair/head/torso/legs/arms/tail/etc...). 
 
 7. When you're sure that you've gotten everything for your character added to the FMV window, select 'Export'. Name the model whatever you want and press save. You're all done!
 
