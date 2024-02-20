@@ -9,11 +9,16 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 
 
 # Steps
-1. Export using Anamnesis export a .chara file (usually stored in your C:\Users\*username*\Documents\Anamnesis\Characters' folder)
-2. Using FFXIV MMD Tools Helper in Blender, press the 'Read .chara file' button and open the .chara file you just created
+1. In Anamnesis, export a .chara file (usually stored in your `C:\Users\*username*\Documents\Anamnesis\Characters` folder)
+2. In Blender using FFXIV MMD Helper addon, press the 'Read .chara file' button and open the .chara file you just created
+
+    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/056e60e1-efee-41bf-a669-9406e3ede3dc)
+
 3. It will read the .chara file and output the details in the System Console (to view it, go to Blender's "Window" -> "Toggle System Console")
+    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/1663c22d-6967-4f13-a085-b8b1303bef60)
+
 4. Go to TexTools ("Options" -> "Customize") and copy/paste the color data from the Blender System Console into each box
-![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/1e8c7f74-115e-49cc-acd0-8dada01e6bd5)
+    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/1e8c7f74-115e-49cc-acd0-8dada01e6bd5)
 
 5. Go to TexTools ("Options" -> "Customize") and set the "Default Race" as the race of your character in the .chara file
 
@@ -31,7 +36,7 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/6f7dad0f-099d-4206-98ff-9f8d9e1678bd)
 
-    By default, .fbx file will be saved in your stored in your C:\Users\*username*\Documents\TexTools\Saved\FullModel\*whatever_you_called_it*' folder
+    By default, .fbx file will be saved in your stored in your `C:\Users\*username*\Documents\TexTools\Saved\FullModel\*whatever_you_called_it*` folder
 
 
     After you're finished with this, you can import your .fbx file into Blender using the steps in the [next guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character).
