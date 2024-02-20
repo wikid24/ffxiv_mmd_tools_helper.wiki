@@ -1,10 +1,12 @@
 # Prerequisites
 In addition to having this plugin (FFXIV MMD Tools Helper) installed and running in Blender, you also need:
-- Textools installed and running
-- Anamnesis installed and running
+- [Anamnesis](https://github.com/imchillin/Anamnesis) installed and running
+- [FFXIV TexTools](https://www.ffxiv-textools.net) installed and running
 - [Colorsetter Addon](https://drive.google.com/drive/folders/10ashyJJ4HhJqFxDVnGU6s9lyJ0aFHRwa) must be installed in Blender
 
 # Part 1 - Downloading the raw (unmodified) textures from TexTools
+
+
 
 TBD
 
