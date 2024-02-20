@@ -23,13 +23,10 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/1e8c7f74-115e-49cc-acd0-8dada01e6bd5)
 
 
-5. If your character is Au Ra or Hyur Highlander, set the tribe for your Skin Race, otherwise leave it on Hyur Midlander as default
+5. If your character is Au Ra or Hyur Highlander, set the tribe for your Skin Race, otherwise leave it on Hyur Midlander. Also set the Default Race.
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/3076c8cb-2be5-4263-b811-f2f454d306a3)
 
-
-7. "Default Race" as the race of your character in the .chara file
-
-8. Now it's time to build your model in TexTools. Copy/Paste the model name from Blender System Console to the TexTools seach textbox and choose 'By Set'. A list of models matching that text you just pasted in will show up. 
+6. Now it's time to build your model in TexTools. Copy/Paste the model name from Blender System Console to the TexTools seach textbox and choose 'By Set'. A list of models matching that text you just pasted in will show up. 
 
     For face/hair/tail there should only be one option selected:
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/8451d35c-2af3-48f8-bd2c-af1847c51712)
@@ -39,7 +36,7 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 
     If your character's race/gender is not directly selectable, choose one that applies to your model as well as the **closest associated race/gender** (for example on most torsos, the female human torso is the same as the female miqote/au-ra torso) and select 'Add to FMV'. Repeat this as many times as necessary until you have a FULL character model (hair/head/torso/legs/arms/tail/etc...). 
 
-9. When you're sure that you've gotten everything for your character added to the FMV window, select 'Export'. Name the model whatever you want and press save. You're all done!
+7. When you're sure that you've gotten everything for your character added to the FMV window, select 'Export'. Name the model whatever you want and press save. You're all done!
 
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/6f7dad0f-099d-4206-98ff-9f8d9e1678bd)
 
