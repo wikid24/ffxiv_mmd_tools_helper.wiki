@@ -17,4 +17,4 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 6. Now it's time to build your model in TexTools. Copy/Paste the model name from Blender System Console to the TexTools seach textbox and choose 'By Set'. A list of options (or just one if you're lucky) will show up. If your character's race is not selectable, choose the one that applies to your model as well as the closest associated race/gender (for example on most torsos, the female human torso is the same as the female miqote torso) and select 'Add to FMV'. Repeat this as many times as necessary until you have a FULL character model (hair/head/torso/legs/arms/tail/etc...). 
 7. When you're sure that you've gotten everything for your character added to the FMV window, select 'Export'. Name the model whatever you want and press save. You're all done!
 
-After you're finished with this, you can import your .fbx file into Blender using the steps in the next guide.
+After you're finished with this, you can import your .fbx file into Blender using the steps in the [next guide](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character).
