@@ -37,10 +37,10 @@ To use Colorsetter Addon we need the original, raw unedited image files for the 
     
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/96b28296-d3c7-45f5-8118-066b8a48b513)
 
-4) Repeat step 3 for every single texture map that is displayed on the dropdown
+4) Repeat step 3 for every single texture map that is displayed on the dropdown EXCEPT FOR THE COLORSET MODULE
 
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/96e94cab-985f-48fb-a0ec-1e23283571b1)
 
     Congrats you have all the textures needed to apply the Colorsetter shaders for this body part! On to part 2...
 
-# TO BE COMPLETED, I STILL NEED TO WRITE HOW O USE THE COLORSET MODULE IN TEXTOOLS *dead*
+# TO BE COMPLETED, I STILL NEED TO WRITE HOW TO USE THE COLORSET MODULE IN TEXTOOLS *dead*
