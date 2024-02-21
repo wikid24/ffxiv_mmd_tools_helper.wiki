@@ -41,33 +41,6 @@ To use Colorsetter Addon we need the original, raw unedited image files for the 
 
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/96e94cab-985f-48fb-a0ec-1e23283571b1)
 
-
     Congrats you have all the textures needed to apply the Colorsetter shaders for this body part! On to part 2...
 
-# Part 2 - Apply Colorsetter Shader for Body/Hair/Skin/Face/etc.
-
-Continuing on from Part 1, since we have the texture exported, we can apply the Colorsetter Shaders for skin.
-
-1) By simply looking at the selected object it's a skin-type material, we're going to apply Colorsetter's skin preset:
-
-    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/b03ed27e-6209-4c00-adae-6d60902439e8)
-
-2) This addon will attempt to find the skin type and apply it. You'll know if it found the files successfully if you actually has some texture files applied in these textboxes. If it didn't, we move on to next step.
-
-    
-    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/a6fe377f-9a05-4b2e-b296-435b22041532)
-
-
-3) (only needed if step 2 did not automatically apply the texture files) To find the texture files, navigate to where your textures are stored and press the search icon
- 
-    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/c2926a7e-1f5a-40ed-9a73-729851999d22)
-
-4) Now that we actually have the shaders applied in Blender, we can leverage the Anamnesis .chara file to apply the color settings to the shaders so that they actually use the same colors as in-game. With your character's aramature (bones) selected, In the 'Import FFXIV Model' section, select `Apply to Model`, and pick any .chara file.
-
-   
-   ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/bb613a7a-9cd1-4926-8ecf-d2a8fdf6cfe1)
-
-    It will apply the colors and settings automatically. BOOM. Done.
-
-    ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/fda82574-a809-457f-a23e-6d17713933b5)
-
+# TO BE COMPLETED, I STILL NEED TO WRITE HOW O USE THE COLORSET MODULE IN TEXTOOLS *dead*
