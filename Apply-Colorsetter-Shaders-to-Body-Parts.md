@@ -71,7 +71,7 @@ Continuing on from Part 1, since we have the texture exported, we can apply the 
 
     ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/fda82574-a809-457f-a23e-6d17713933b5)
 
-    Now press the same 'skin' button that you pressed in step 1 to auto apply it to every single body part that should using it, this plugin will do all the work for you.
+    Now press the same 'skin' button that you pressed in step 1 to auto apply it to every single mesh that should using it, this plugin will do all the work for you.
 
 
 # Example Applying shaders to every body part
