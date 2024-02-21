@@ -22,13 +22,13 @@ First things first-- do you want to apply the colorsetter shader addon to Gear/A
 
 ## Export textures for gear:
 
-1) Using the .chara file you got from [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis), read the .chara file. 
+1) Using the .chara file you got from [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis), follow steps 1-3 to read the .chara file data. 
 
 2) Once you've identified the equipment piece, go to 'Textures' tab and export every single texture that is listed
 
 ## Export textures for body parts:
 
-1) Using the .chara file you got from [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis), read the .chara file. 
+1) Using the .chara file you got from [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis), follow steps 1-3 to read the .chara file data.
 
 2) Once you've identified the equipment piece, go to 'Textures' tab and export every single texture that is listed
 
