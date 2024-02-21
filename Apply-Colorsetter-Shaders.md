@@ -1,9 +1,12 @@
-So you imported and rigged your FFXIV character successfully, but the textures are all weird or flat or black, or doesn't match how the textures look in-game? 
+So you [imported and rigged your FFXIV character successfully](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character), but the textures are all weird or flat or black, or doesn't match how the textures look in-game? 
 
-When you export a .fbx file from Textools, it actually rasterizes all of FFXIV's textures with it's own color 'approximations' of what the shaders look like in-game with flat, boring textures, instead of making them simulate the shiny, metallic, glowing, wet, bumpy, or color-popping textures from your gear, as well as the skin/hair/face/tattoo colors for the rest of the body. 
+When you [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis), it actually replaces all of an FFXIV's raw textures with it's own color 'approximations' of what the shaders look like in-game with it's own flat, boring textures. 
 
-The FFXIV MMD Tools Helper addon is mostly a wrapper on top of the Colorsetter addon to make it _much simpler_ to use with a UI that simplifies the whole process for you.
+The Colorsetter addon fixes these boring textures by replicating the same look as in-game-- it simulates the shiny, metallic, glowing, wet, bumpy, or color-popping textures from your gear, as well as the skin/hair/face/tattoo colors for the rest of the body. 
 
+To do that it needs to replace the default flat textures that came with the .fbx file with the _original raw, unedited textures_, then apply the Colorsetter addon's special shaders to it.
+
+This FFXIV MMD Tools Helper addon is mostly a wrapper _on top of_ the Colorsetter addon to make it _much simpler_ to use.
 
 # Prerequisites
 In addition to having this plugin (FFXIV MMD Tools Helper) installed and running in Blender, you also need:
