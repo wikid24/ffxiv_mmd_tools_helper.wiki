@@ -16,7 +16,7 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 - [FFXIV TexTools](https://www.ffxiv-textools.net) installed and running
 - [Colorsetter Addon](https://drive.google.com/drive/folders/10ashyJJ4HhJqFxDVnGU6s9lyJ0aFHRwa) must be installed in Blender
 
-# Part 1 - Extracting Textures for Body/Hair/Skin/Face/etc.
+# Part 1 - Extracting Textures for Equipment
 
 To use Colorsetter Addon we need the original, raw unedited image files for the body part or equipment/accesstory you'd like to apply it to (we get those from exporting them directly from TexTools). 
 
