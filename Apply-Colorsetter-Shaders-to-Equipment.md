@@ -1,3 +1,5 @@
+#PAGE IS STILL UNDER CONSTRUCTION
+
 https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/0159a68a-b682-49dc-a768-3122d81ae479
 
 So you [imported and rigged your FFXIV character successfully](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Import-and-Animate-an-FFXIV-character), but the textures are all weird or flat or black, or doesn't match how the textures look in-game? 
