@@ -14,15 +14,23 @@ In addition to having this plugin (FFXIV MMD Tools Helper) installed and running
 - [FFXIV TexTools](https://www.ffxiv-textools.net) installed and running
 - [Colorsetter Addon](https://drive.google.com/drive/folders/10ashyJJ4HhJqFxDVnGU6s9lyJ0aFHRwa) must be installed in Blender
 
-# Part 1 - Downloading the raw (unmodified) textures from TexTools
+# Part 1 - Extracting the raw (unmodified) textures from TexTools
 
 To use Colorsetter Addon we need the original, raw unedited image files for the body part or equipment/accesstory you'd like to apply it to (we get those from exporting them directly from TexTools). 
 
-First things first do you want to apply the colorsetter shader addon to Gear/Accessories ? Or to Body parts?
+First things first-- do you want to apply the colorsetter shader addon to Gear/Accessories ? Or to Body parts?
 
 ## Export textures for gear:
 
+1) Using the .chara file you got from [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis), read the .chara file. 
+
+2) Once you've identified the equipment piece, go to 'Textures' tab and export every single texture that is listed
+
 ## Export textures for body parts:
+
+1) Using the .chara file you got from [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis), read the .chara file. 
+
+2) Once you've identified the equipment piece, go to 'Textures' tab and export every single texture that is listed
 
 
 
