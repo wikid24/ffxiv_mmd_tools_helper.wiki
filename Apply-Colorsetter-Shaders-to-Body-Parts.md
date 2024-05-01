@@ -7,7 +7,7 @@ When you [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd
 The Colorsetter addon fixes these boring textures by replicating the same look as in-game-- the same skin/hair/face/tattoo colors as well as some subsurface scattering, slight shine, the hair colors/dyes etc. for the body. 
 
 To do that it needs to:
-1) replace the default flat textures that came with the original .fbx file with the _original raw, unedited textures_ straight from FFXIV 
+1) replace the default flat textures that came with the .fbx file with the _original raw, unedited textures_ straight from FFXIV 
 2) apply the Colorsetter addon's special shaders to it.
 
 This FFXIV MMD Tools Helper addon is mostly a wrapper _on top of_ the Colorsetter addon to make it _much simpler_ to use.
