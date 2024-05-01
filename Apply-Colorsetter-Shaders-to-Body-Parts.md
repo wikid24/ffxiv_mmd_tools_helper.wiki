@@ -4,7 +4,7 @@ So you [imported and rigged your FFXIV character successfully](https://github.co
 
 When you [export a .fbx file from Textools](https://github.com/wikid24/ffxiv_mmd_tools_helper/wiki/Export-.fbx-from-Textools-using-Anamnesis), it actually replaces all of an FFXIV's raw textures with it's own color 'approximations' of what the shaders look like in-game with it's own flat, boring textures. 
 
-The Colorsetter addon fixes these boring textures by replicating the same look as in-game-- it simulates the shiny, metallic, glowing, wet, bumpy, or color-popping textures from your gear, as well as the skin/hair/face/tattoo colors for the rest of the body. 
+The Colorsetter addon fixes these boring textures by replicating the same look as in-game-- the same skin/hair/face/tattoo colors as well as some subsurface scattering, slight shine, the hair colors/dyes etc. for the body. 
 
 To do that it needs to replace the default flat textures that came with the .fbx file with the _original raw, unedited textures_, then apply the Colorsetter addon's special shaders to it.
 
