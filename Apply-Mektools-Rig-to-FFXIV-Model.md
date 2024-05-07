@@ -9,7 +9,7 @@ Longer answer: It's a layer of controls (in the form of small geometric lines in
 
 # Prerequisites
 In addition to having this plugin (FFXIV MMD Tools Helper) installed and running in Blender, you also need:
-- [MekTools](https://www.xivmodarchive.com/modid/22780) installed and running (currently I only reccomend version 0.35 since it's compatible with Blender V3.x.x, until I've finished updating my addon's code to Blender 4.x.x)
+- [MekTools](https://www.xivmodarchive.com/modid/22780) installed and running (currently I only recommend version 0.35 since it's compatible with Blender V3.x.x, until I've finished updating my addon's code to Blender 4.x.x)
 
 
 # How to use
