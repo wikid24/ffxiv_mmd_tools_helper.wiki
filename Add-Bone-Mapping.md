@@ -1,4 +1,4 @@
-![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/89cee7ed-3153-4a40-b537-b1f6c9b27391)
+![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/9a2f4da6-899b-491a-9001-d04e39b2ed52)
 
 Displayed when entering 'Bone Mapping Mode' in the animation retargeting addon.
 
@@ -20,6 +20,7 @@ Controls:
 - **Target bone name**: Click on it to set this bone as the active bone in the viewport (useful if all the bones are in Japanese and it's hard to know visually which bone is actually mapped)
 - **Find source bone**: Click on it to automatically find the source bone (based on what is on the target bone field). Uses the [metadata dictionary](https://github.com/wikid24/ffxiv_mmd_tools_helper/blob/master/ffxiv_mmd_tools_helper/data/bones_metadata_ffxiv_dictionary.csv) to find a bone names on the same row
 - **Source bone name**: Click on it to set this bone as the active bone in the viewport (useful if all the bones are in Japanese and it's hard to know visually which bone is actually mapped)
+- **Auto-Fix the Mapping List**: Attempts to find any broken mappings by looking for the equivalent source armature or target armature bone name (based on the same row of data on the [metadata dictionary](https://github.com/wikid24/ffxiv_mmd_tools_helper/blob/master/ffxiv_mmd_tools_helper/data/bones_metadata_ffxiv_dictionary.csv)
 - **Clear The Mapping List**: Wipes the entire mapping list.
 
 Video:
