@@ -3,7 +3,7 @@ https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/29e54b12-718e-
 
 So you [imported and rigged your FFXIV character successfully] but you wanna start manually animating your character in blender easily? Not a problem, just apply a MekTools rig! What is a MekTools rig? 
 
-Simply answer:It's an easy way to manually grab these body parts in blender that pulls all of the connected bones _together_
+Simple answer: It's an easy way to manually grab these body parts in blender that pulls all of the connected bones _together_
 
 Longer answer: It's a layer of controls (in the form of small geometric lines in blender) that sits _on-top_ of the pre-existing bone structure. The MekTools rig has Forward Kinematics & Inverse Kinematics already applied, so that when you move the controls, it hijack's the model's bone's vertex groups so that you don't need to animate each bone one by one.
 
