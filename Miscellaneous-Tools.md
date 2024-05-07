@@ -1,4 +1,4 @@
-![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/2e9399b8-1897-47dd-af46-279fad7c04e6)
+![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/f29190a3-d4c0-4f08-9469-fc512f344828)
 
 Sections:
 - [Dropdown List](#dropdown-list)
@@ -6,6 +6,7 @@ Sections:
 - [Rigify Meta-Rig](#rigify-meta-rig)
 - [MekTools Rig](#mektools-rig)
 - [Bone Compare](#bone-compare)
+- [VMD Inspector](#vmd-inspector)
 
 ------
 
@@ -179,3 +180,16 @@ We're done with the MMD Model, we just needed it for the scale number, you can d
 ![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/09210619-85f4-418f-bafb-842377b63a0d)
 
 All done. When you import the VMD Motion file, you should find that the animation now better closely aligns with your FFXIV Model file.
+
+------ 
+
+### VMD Inspector
+![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/e19233ab-914e-48fc-872b-bcf15d71289d)
+
+UNDER CONSTRUCTION
+
+#### Read VMD
+Reads a VMD File and outputs the results to the Blender Console Window
+
+#### Compare VMD
+Reads a VMD File, compares it against the currently selected armature and outputs the results to the Blender Console Window
