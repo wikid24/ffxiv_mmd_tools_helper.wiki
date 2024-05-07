@@ -193,3 +193,5 @@ Reads a VMD File and outputs the results to the Blender Console Window
 
 #### Compare VMD
 Reads a VMD File, compares it against the currently selected armature and outputs the results to the Blender Console Window
+
+![328394567-e30f74de-6168-4e9c-90e5-e7ab78971914](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/0b86d17c-3ede-45bb-b57d-c0b2abbe2cf9)
