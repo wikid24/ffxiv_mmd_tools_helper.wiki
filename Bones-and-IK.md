@@ -1,4 +1,4 @@
-![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/1fcd5396-ca1b-40bd-9056-7a144297acf3)
+![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/0a9e053c-1e3c-4d37-851b-8a5b664b94f8)
 
 Sections:
 - [Visibility Shortcuts](#visibility-shortcuts)
@@ -158,8 +158,13 @@ https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/f2aa4972-e705-
 
 ### Find & Replace
 
-![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/3f2b77ad-7c98-4b20-b205-e89344daa5cd)
+![image](https://github.com/wikid24/ffxiv_mmd_tools_helper/assets/19479648/4f61d314-346a-46b2-8f5e-f365862f0acf)
 
+#### Search Mode
+When attempting to use 'Find' or 'Replace' buttons, can specify if you want to search by:
+- Blender Bone Name
+- MMD Japanese Bone Name
+- MMD English Bone Name
 
 #### Find 
 Will search for any bone of the selected armature (in edit mode or pose mode) containing the search text provided
